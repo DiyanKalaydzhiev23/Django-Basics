@@ -1,0 +1,12 @@
+{% load static %}
+<header>
+    <nav>
+      <img src="{% static 'images/headphones.png' %}" alt="headphones" />
+      <a href="{% url 'albums:home' %}">Home</a>
+      <ul></ul>
+      <ul>
+        <li><a href="{% url 'albums:create' %}">Create Album</a></li>
+        <li><a href="{% url 'profiles:detail' %}">Profile</a></li>
+      </ul>
+    </nav>
+</header>
